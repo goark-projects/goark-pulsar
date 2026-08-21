@@ -1,0 +1,44 @@
+# Goark Apache Pulsar
+
+Goark Apache Pulsar 是 Goark 生态的 Pulsar 集成模块，目标是提供 topic、subscription、producer、consumer 和 reader 的 Go 原生适配边界。
+
+## 当前状态
+
+本仓库已完成基础工程初始化，当前尚未承诺稳定公共 API。后续实现应按小步提交推进，每次功能变更都需要对应的 Go 测试或清晰的验证记录。
+
+## 模块路径
+
+```text
+module github.com/goark-projects/goark-apache-pulsar
+```
+
+## 规划边界
+
+- Pulsar producer、consumer、reader 抽象
+- subscription、ack、nack、重投递和死信边界
+- 认证、TLS、租户/命名空间配置和可观测插件
+- 与 Goark 应用生命周期、配置和错误模型对齐
+
+## 非目标
+
+- 不在仓库初始化阶段实现完整 Pulsar 客户端封装
+- 不引入 Java 风格运行时扫描、代理或复杂注解模型
+
+## 快速检查
+
+```bash
+go test ./...
+go vet ./...
+```
+
+## 工程约定
+
+- Go 版本跟随 Goark 生态主线，当前模块声明为 `go 1.25`。
+- 代码、脚本、配置和文档统一使用 UTF-8 与 LF。
+- Go 代码注释使用标准简体中文，只解释非显而易见的设计意图、边界和失败语义。
+- 公共 API 优先显式接口、小结构体和可组合选项，不使用 Java 风格运行时扫描或重代理模型。
+- 功能实现必须包含边界条件、错误处理、上下文取消和并发安全复核。
+
+## 许可证
+
+本项目使用 Apache License 2.0。
