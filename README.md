@@ -9,7 +9,7 @@ Goark Apache Pulsar 是 Goark 生态的 Pulsar 集成模块，目标是提供 to
 ## 模块路径
 
 ```text
-module github.com/goark-projects/goark-apache-pulsar
+module goark.dev/pulsar
 ```
 
 ## 规划边界

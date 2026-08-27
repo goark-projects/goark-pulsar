@@ -4,7 +4,7 @@
 
 保持消息集成库定位：API 应显式表达 Pulsar 的 tenant、namespace、topic、subscription、message id 和 ack 语义。
 
-- Module path: `github.com/goark-projects/goark-apache-pulsar`.
+- Module path: `goark.dev/pulsar`.
 - Keep this repository Go-native: explicit APIs, deterministic setup, small runtime contracts, and testable adapters.
 - Do not import Java/Spring runtime scanning, reflection-heavy proxy models, or broad framework behavior unless a written design explicitly justifies it.
 - Use UTF-8 and LF for all generated files. Go comments must be concise standard Simplified Chinese.
